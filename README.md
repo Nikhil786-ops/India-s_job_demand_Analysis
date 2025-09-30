@@ -40,19 +40,10 @@ Jan
 Feb
 Mar
 Data Analyst
-8,494
-6,124
-6,218
-Data Scientist
-6,915
-4,956
-4,779
-Data Engineer
-2,655
-3,060
-3,183
 
-ContributingFork, branch, commit, and PR. See Code of Conduct (CODE_OF_CONDUCT.md).LicenseMIT – see LICENSE.AcknowledgmentsDataset by Luke Barousse.
+Data Scientist
+
+Data Engineer
 
 
 
